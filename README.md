@@ -6,12 +6,15 @@ Reels verticales explicativos en **3D estilo toon, hechos 100 % por código**: T
 
 ## Videos
 
-| ¿Por qué el tanque va en el techo? | Cohete que aterriza solo |
-|---|---|
-| <!-- VIDEO 1: arrastra aquí tanque_en_el_techo.mp4 al editar este README en GitHub --> _Video pendiente_ | <!-- VIDEO 2: arrastra aquí cohete.mp4 al editar este README en GitHub --> _Video pendiente_ |
-| 14 s · 1080×1920 · loop | 70 s · 1080×1920 · cadena de "peros" |
+### ¿Por qué el tanque va en el techo?
+14 s · 1080×1920 · loop
 
-> Para poner los videos: edita este archivo en GitHub y arrastra el `.mp4` encima del texto "Video pendiente". GitHub lo sube y lo muestra con reproductor.
+https://github.com/user-attachments/assets/4bef8bc1-7ba0-43a2-9270-56c0f1edd597
+
+### Cohete que aterriza solo
+70 s · 1080×1920 · cadena de "peros"
+
+https://github.com/user-attachments/assets/fd86dce7-b3b4-4875-9ee5-d337a19ff6bf
 
 <p align="center"><img src="docs/proceso.gif" alt="Proceso en GIF" width="480"></p>
 
